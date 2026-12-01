@@ -94,7 +94,6 @@ These filters allow users to explore sales data dynamically.
 MCA Student | Software Development & Data Analytics
 
 - GitHub: [chpranav101](https://github.com/chpranav101)
-- LinkedIn: Add your LinkedIn profile URL here.
 
 ---
 ⭐ If you find this project interesting, consider giving this repository a star!
