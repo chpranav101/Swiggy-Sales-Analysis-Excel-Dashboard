@@ -1,14 +1,18 @@
 # 🍔 Swiggy Sales Analysis Dashboard | Microsoft Excel
 
-An interactive Microsoft Excel dashboard built to analyze Swiggy food-delivery sales data, monitor business KPIs, and explore sales trends and customer ratings.
-
-## 📌 Project Overview
-
-This project analyzes **197,430 data records** to understand sales performance, customer satisfaction, order patterns, and geographical sales distribution. The dashboard uses Pivot Tables, Pivot Charts, and interactive Slicers for dynamic exploration.
+An interactive Excel dashboard project to analyze Swiggy food delivery sales data, track business KPIs, and generate meaningful business insights.
 
 ## 📊 Dashboard Preview
 
-![Swiggy Sales Analysis Dashboard](Images/dashboard.png)
+![Swiggy Sales Dashboard](dashboard.png)
+
+## 📌 Project Overview
+
+This project focuses on analyzing Swiggy sales data to understand business performance, customer satisfaction, order trends, and geographical sales distribution.
+
+The dashboard was developed using Microsoft Excel with Pivot Tables, Pivot Charts, and interactive Slicers.
+
+**Dataset Size:** Approximately 197K records.
 
 ## 🎯 Business Objectives
 
@@ -17,11 +21,11 @@ This project analyzes **197,430 data records** to understand sales performance, 
 - Analyze average order value and total orders.
 - Identify daily, weekly, monthly, and quarterly sales trends.
 - Compare Veg and Non-Veg sales.
-- Identify top-performing cities and state-wise sales distribution.
+- Identify top-performing cities and states.
 
-## 📈 Project Results — Dashboard KPIs
+## 📈 Key Performance Indicators (KPIs)
 
-| KPI | Dashboard Value |
+| KPI | Value |
 |---|---:|
 | Total Sales | ₹53.01M |
 | Average Rating | 4.34 |
@@ -29,17 +33,15 @@ This project analyzes **197,430 data records** to understand sales performance, 
 | Ratings Count | 5.59M |
 | Total Orders | 197.43K |
 
-*Values above are displayed in the completed dashboard.*
-
 ## 📊 Dashboard Features
 
-1. **Monthly Sales Trend** — tracks revenue changes month by month.
-2. **Daily Sales Trend** — compares sales across days of the week.
-3. **Sales by Food Type** — compares Veg and Non-Veg revenue.
-4. **State-wise Sales** — visualizes geographical sales distribution.
-5. **Quarterly Performance** — summarizes sales, ratings, and orders by quarter.
-6. **Top 5 Cities by Sales** — identifies the highest-revenue cities.
-7. **Weekly Sales Trend** — shows weekly sales patterns.
+1. **Monthly Sales Trend:** Analyzes monthly revenue fluctuations.
+2. **Daily Sales Trend:** Compares sales across days of the week.
+3. **Sales by Food Type:** Compares Veg and Non-Veg revenue.
+4. **State-wise Sales:** Visualizes geographical sales distribution.
+5. **Quarterly Performance:** Compares sales, ratings, and orders.
+6. **Top 5 Cities:** Identifies cities generating the highest revenue.
+7. **Weekly Sales Trend:** Analyzes weekly sales patterns.
 
 ## 🎛️ Interactive Filters
 
@@ -47,15 +49,17 @@ This project analyzes **197,430 data records** to understand sales performance, 
 - Food Category
 - Restaurant Name
 
+These filters allow users to explore sales data dynamically.
+
 ## 🖼️ Business Requirements
 
 ### KPI Requirements
 
-![KPI Requirements](Images/problem-statement-kpis.png)
+![KPI Requirements](problem-statement-kpis.png)
 
 ### Chart Requirements
 
-![Chart Requirements](Images/problem-statement-charts.png)
+![Chart Requirements](problem-statement-charts.png)
 
 ## 🛠️ Tools & Technologies
 
@@ -68,29 +72,29 @@ This project analyzes **197,430 data records** to understand sales performance, 
 
 ## 💡 Key Learnings
 
-- Analyzing and summarizing a large sales dataset in Excel.
-- Defining and tracking business KPIs.
-- Building interactive dashboards with Pivot Tables, Pivot Charts, and Slicers.
-- Communicating sales trends and business performance through visualizations.
+- Practical data analysis using Microsoft Excel.
+- Creating interactive business dashboards.
+- Developing and tracking business KPIs.
+- Analyzing customer ratings and sales performance.
+- Transforming raw data into meaningful visual insights.
 
-## 📁 Repository Structure
+## 📁 Project Files
 
-```text
-Swiggy-Sales-Analysis-Excel-Dashboard/
-├── Images/
-│   ├── dashboard.png
-│   ├── problem-statement-kpis.png
-│   └── problem-statement-charts.png
-├── Swiggy Raw Data Excel.xlsx
-└── README.md
-```
+| File | Description |
+|---|---|
+| Swiggy Raw Data Excel.xlsx | Excel workbook and project data |
+| dashboard.png | Dashboard preview |
+| problem-statement-kpis.png | KPI requirements |
+| problem-statement-charts.png | Chart requirements |
 
 ## 👨‍💻 Author
 
-**Pranav Chougule**  
+**Pranav Chougule**
+
 MCA Student | Software Development & Data Analytics
 
 - GitHub: [chpranav101](https://github.com/chpranav101)
+- LinkedIn: Add your LinkedIn profile URL here.
 
 ---
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project interesting, consider giving this repository a star!
