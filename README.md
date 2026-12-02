@@ -161,17 +161,17 @@ Swiggy-Sales-Analysis-Excel-Dashboard/
 
 ## 🖼️ Dashboard Preview
 
-![Swiggy Sales Analysis Dashboard](Images/dashboard.png)
+![Swiggy Sales Analysis Dashboard](dashboard.png)
 
 ## 📋 Business Requirements
 
 ### KPI Requirements
 
-![KPI Requirements](Images/problem-statement-kpis.png)
+![KPI Requirements](problem-statement-kpis.png)
 
 ### Chart Requirements
 
-![Chart Requirements](Images/problem-statement-charts.png)
+![Chart Requirements](problem-statement-charts.png)
 
 ## ▶️ How to Use
 
