@@ -148,15 +148,11 @@ The dashboard provides insights into:
 
 ```text
 Swiggy-Sales-Analysis-Excel-Dashboard/
-│
-├── Images/
-│   ├── dashboard.png
-│   ├── problem-statement-kpis.png
-│   └── problem-statement-charts.png
-│
-├── Swiggy Raw Data Excel.xlsx
-│
-└── README.md
+├── README.md
+├── Swiggy Sales Analysis.xlsx
+├── dashboard.png
+├── problem-statement-kpis.png
+└── problem-statement-charts.png
 ```
 
 ## 🖼️ Dashboard Preview
